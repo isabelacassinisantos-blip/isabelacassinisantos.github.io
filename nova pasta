@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head> 
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>bolota</title>
+        <style>
+          header{
+            background-color: #C2ACE6; 
+            color: #197B5C;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+          }
+          main{
+            background-color: #C2ACE6;
+            color: #197B5C;
+            max-width: 800px;
+            margin: 0 auto;
+            }
+        </style>
+    </head>
+     <body>
+         <header>
+            <h1>agrinho</h1>
+            <p>djnsjnhcfd</p>
+        </header>
+        <main>
+            <h2>primeiro site</h2>
+            <p>por:Isabela</p>
+            <p>blahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh</p>
+        </main>
+    </body>
+</html>
